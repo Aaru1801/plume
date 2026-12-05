@@ -1,0 +1,1904 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T19:23:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 484143507,
+  "lat": 43.6462360,
+  "lon": -79.9203312,
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "node",
+  "id": 558723714,
+  "lat": 43.8287543,
+  "lon": -79.6624265,
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "node",
+  "id": 10722700401,
+  "lat": 43.1202019,
+  "lon": -79.2431439,
+  "tags": {
+    "note": "Series of pipes sticking out of the ground. Label says \"Warning, Underground Natural Gas Pipeline\". Another series of pipes across the street near the parking lot at Ray Woodfield Drive, but I was unable to verify them. Brock uses natgas for power & heat.",
+    "pipeline": "substation",
+    "substance": "gas",
+    "substation": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11557710425,
+  "lat": 43.2540679,
+  "lon": -79.9278801,
+  "tags": {
+    "building": "school",
+    "pipeline": "substation",
+    "substance": "gas",
+    "substation": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 11887698454,
+  "lat": 43.5724161,
+  "lon": -79.6750380,
+  "tags": {
+    "operator": "Enbridge",
+    "operator:wikidata": "Q1339966",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "node",
+  "id": 13981231983,
+  "lat": 43.5364037,
+  "lon": -80.2198606,
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "node",
+  "id": 14202295066,
+  "lat": 43.5641641,
+  "lon": -80.2037685,
+  "tags": {
+    "man_made": "works",
+    "name": "Ralson",
+    "product": "steel_products"
+  }
+},
+{
+  "type": "way",
+  "id": 14340604,
+  "center": {
+    "lat": 43.8166286,
+    "lon": -79.1704443
+  },
+  "tags": {
+    "access": "yes",
+    "fee": "no",
+    "landuse": "industrial",
+    "name": "ZooShare Biogas Facility",
+    "parking": "surface",
+    "plant:method": "anaerobic_digestion",
+    "plant:output:electricity": "500 KW",
+    "plant:source": "biogas",
+    "power": "plant",
+    "start_date": "2021"
+  }
+},
+{
+  "type": "way",
+  "id": 23488870,
+  "center": {
+    "lat": 43.6424917,
+    "lon": -79.3701255
+  },
+  "tags": {
+    "industrial": "sugar_refinery",
+    "landuse": "industrial",
+    "name": "Redpath Sugar Refinery",
+    "wikidata": "Q7306212",
+    "wikipedia": "en:Redpath Sugar Refinery"
+  }
+},
+{
+  "type": "way",
+  "id": 24397288,
+  "center": {
+    "lat": 43.2690077,
+    "lon": -79.8003992
+  },
+  "tags": {
+    "addr:city": "Hamilton",
+    "addr:country": "CA",
+    "addr:housenumber": "1330",
+    "addr:postcode": "L8N 3J5",
+    "addr:province": "ON",
+    "addr:street": "Burlington Street East",
+    "contact:phone": "+1 905 548 7200",
+    "industrial": "steel_mill",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "ArcelorMittal Dofasco",
+    "operator": "ArcelorMittal",
+    "product": "steel"
+  }
+},
+{
+  "type": "way",
+  "id": 25481980,
+  "center": {
+    "lat": 43.3092531,
+    "lon": -79.8017515
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Skyway Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 29004314,
+  "center": {
+    "lat": 43.7775410,
+    "lon": -79.4987449
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "168",
+    "addr:province": "Ontario",
+    "addr:street": "Albany Road",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "brick",
+    "landuse": "industrial",
+    "layer": "1",
+    "name": "Central Utilities",
+    "operator": "York University",
+    "plant:method": "combustion",
+    "plant:output:electricity": "10 MW",
+    "plant:source": "gas",
+    "power": "plant",
+    "source": "https://energymanagement.info.yorku.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 33539698,
+  "center": {
+    "lat": 43.6334987,
+    "lon": -79.4796822
+  },
+  "tags": {
+    "addr:city": "Etobicoke",
+    "addr:housenumber": "130",
+    "addr:province": "Ontario",
+    "addr:street": "The Queensway",
+    "man_made": "wastewater_plant",
+    "name": "Humber Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 33787918,
+  "center": {
+    "lat": 43.5603865,
+    "lon": -79.8453440
+  },
+  "tags": {
+    "generator:source": "gas",
+    "landuse": "industrial",
+    "name": "Halton Hills Generating Station",
+    "operator": "Atura Power",
+    "plant:method": "combustion",
+    "plant:output:electricity": "641.5 MW",
+    "plant:source": "gas",
+    "power": "plant",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 35062297,
+  "center": {
+    "lat": 43.8180071,
+    "lon": -79.0510570
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Duffins Creek Water Pollution Control Plant",
+    "note": "construction at east end to expand plant",
+    "operator": "Durham Region, York Region",
+    "wikidata": "Q5312371"
+  }
+},
+{
+  "type": "way",
+  "id": 39944751,
+  "center": {
+    "lat": 43.7430246,
+    "lon": -80.0709207
+  },
+  "tags": {
+    "canvec:UUID": "d754ad46df70465d852c0589ce75f962",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 40597114,
+  "center": {
+    "lat": 43.1788863,
+    "lon": -80.3746410
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 43935008,
+  "center": {
+    "lat": 43.9029942,
+    "lon": -79.0840505
+  },
+  "tags": {
+    "canvec:CODE": "1350012",
+    "industrial:type": "pit",
+    "landuse": "landfill",
+    "name": "Brock South Landfill",
+    "note": "was never used as a landfill",
+    "source": "CanVec_Import_2009",
+    "wikipedia": "en:Brock Road Landfills"
+  }
+},
+{
+  "type": "way",
+  "id": 43936494,
+  "center": {
+    "lat": 43.9718266,
+    "lon": -79.7182670
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "f00bc5d362a14df5881e53caf58dd5ec",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 43937093,
+  "center": {
+    "lat": 43.3354604,
+    "lon": -79.9326202
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360052",
+    "canvec:UUID": "35e32503d88e4a66a0cf07f6e5d0e06f",
+    "industrial": "oil",
+    "landuse": "industrial",
+    "name": "Waterdown Pumping Station",
+    "operator": "Imperial Oil",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 43937669,
+  "center": {
+    "lat": 43.3452469,
+    "lon": -79.9833139
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "176cc3b838204638b0b684ca857bfa05",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 43937670,
+  "center": {
+    "lat": 43.4712205,
+    "lon": -79.7603137
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "34301dab0b5c4a8b91a0a3d3fa2c0414",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 56989974,
+  "center": {
+    "lat": 43.1221262,
+    "lon": -79.2456505
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "description": "Four Gas Generators provide hot water, electricity, and cold water (through an absorption chiller) to 85% of Brock's Main Campus. Documented thoroughly on Brock's website",
+    "landuse": "industrial",
+    "name": "Central Utilities Building",
+    "operator": "Brock University",
+    "plant:method": "combustion",
+    "plant:output:cold_water": "yes",
+    "plant:output:electricity": "8 MW",
+    "plant:output:hot_water": "yes",
+    "plant:source": "gas",
+    "power": "plant",
+    "roof:shape": "flat",
+    "source": "yahoo",
+    "website": "https://brocku.ca/sustainability/district-energy-system-tour/"
+  }
+},
+{
+  "type": "way",
+  "id": 57384102,
+  "center": {
+    "lat": 43.6736914,
+    "lon": -79.5633893
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Martingrove Feeder Station",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 60723548,
+  "center": {
+    "lat": 43.7820743,
+    "lon": -80.3346698
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "e4759111cbec4ae2b9768dbf75d0ea5c",
+    "landuse": "landfill",
+    "name": "Belwood Transfer Station",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 60723552,
+  "center": {
+    "lat": 43.7679940,
+    "lon": -80.0714626
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "4c427cdbe7cb48a89dd2fdaa03224a0e",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 60723555,
+  "center": {
+    "lat": 43.7949475,
+    "lon": -80.1287086
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "5a109af9a4a64163944338dff459df35",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 60723556,
+  "center": {
+    "lat": 43.9027912,
+    "lon": -80.3868786
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "dabd9a4669c548499637f1bebd05f036",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 60723559,
+  "center": {
+    "lat": 43.9867403,
+    "lon": -80.2037424
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "da78c8020c0a4346a3ad188382b63254",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 60723560,
+  "center": {
+    "lat": 43.9829152,
+    "lon": -80.2025522
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "canvec:CODE": "1360012",
+    "canvec:UUID": "1b09695b48d048b489fd2110a96c7ae8",
+    "landuse": "landfill",
+    "source": "CanVec_Import_2009"
+  }
+},
+{
+  "type": "way",
+  "id": 67472868,
+  "center": {
+    "lat": 43.0141763,
+    "lon": -80.0151233
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 67473594,
+  "center": {
+    "lat": 43.0135327,
+    "lon": -80.0188132
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 67474963,
+  "center": {
+    "lat": 43.0172019,
+    "lon": -80.0153323
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 68153223,
+  "center": {
+    "lat": 43.3685058,
+    "lon": -80.2724224
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 68312110,
+  "center": {
+    "lat": 43.4715197,
+    "lon": -80.2166550
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 68795188,
+  "center": {
+    "lat": 43.3361166,
+    "lon": -80.0973891
+  },
+  "tags": {
+    "industrial": "oil",
+    "landuse": "industrial",
+    "name": "North Westover Station",
+    "operator": "Enbridge",
+    "pipeline": "substation",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 70012158,
+  "center": {
+    "lat": 43.0963802,
+    "lon": -79.6204925
+  },
+  "tags": {
+    "barrier": "fence",
+    "landuse": "industrial",
+    "pipeline": "substation",
+    "source": "CanVec 6.0 - NRCan",
+    "substance": "oil",
+    "utility": "oil"
+  }
+},
+{
+  "type": "way",
+  "id": 70052584,
+  "center": {
+    "lat": 43.0654350,
+    "lon": -79.6779505
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 70053596,
+  "center": {
+    "lat": 43.0712487,
+    "lon": -79.7904041
+  },
+  "tags": {
+    "landuse": "landfill",
+    "source": "CanVec 6.0 - NRCan"
+  }
+},
+{
+  "type": "way",
+  "id": 97914086,
+  "center": {
+    "lat": 43.1462302,
+    "lon": -79.5431230
+  },
+  "tags": {
+    "landuse": "landfill",
+    "note": "domestic landfill",
+    "source": "NRCan-CanVec-7.0"
+  }
+},
+{
+  "type": "way",
+  "id": 100577027,
+  "center": {
+    "lat": 43.1962283,
+    "lon": -79.7723813
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 120342220,
+  "center": {
+    "lat": 43.6497562,
+    "lon": -79.3297524
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "470",
+    "addr:street": "Unwin Avenue",
+    "landuse": "industrial",
+    "name": "Portlands Energy Centre",
+    "operator": "Ontario Power Generation/TransCanada Energy Limited",
+    "plant:method": "combustion",
+    "plant:output:electricity": "550 MW",
+    "plant:source": "gas",
+    "plant:type": "combined_cycle",
+    "power": "plant",
+    "start_date": "2009-04-23",
+    "wikidata": "Q7232096",
+    "wikipedia": "en:Portlands Energy Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 136468289,
+  "center": {
+    "lat": 43.5335158,
+    "lon": -80.2264289
+  },
+  "tags": {
+    "building": "industrial",
+    "landuse": "industrial",
+    "name": "Central Utilities Plant",
+    "operator": "University of Guelph",
+    "plant:method": "combustion",
+    "plant:output:electricity": "yes",
+    "plant:output:steam": "yes",
+    "plant:source": "gas",
+    "power": "plant",
+    "ref": "055"
+  }
+},
+{
+  "type": "way",
+  "id": 158464934,
+  "center": {
+    "lat": 43.7469959,
+    "lon": -79.6801671
+  },
+  "tags": {
+    "addr:housenumber": "8600",
+    "addr:street": "Goreway Drive",
+    "generator:method": "combustion",
+    "generator:source": "gas",
+    "generator:type": "combined_cycle",
+    "landuse": "industrial",
+    "name": "Goreway Power Station",
+    "operator": "Ontario Power Authority",
+    "plant:method": "combustion",
+    "plant:output:electricity": "839.1 MW",
+    "plant:source": "gas",
+    "power": "plant",
+    "source": "Bing",
+    "start_date": "2009-06-04",
+    "wikidata": "Q5586190",
+    "wikipedia": "en:Goreway Power Station"
+  }
+},
+{
+  "type": "way",
+  "id": 176711932,
+  "center": {
+    "lat": 43.6495404,
+    "lon": -79.3312459
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "470",
+    "addr:street": "Unwin Avenue",
+    "building": "industrial",
+    "name": "Portlands Energy Centre",
+    "operator": "Atura Power",
+    "plant:method": "combustion",
+    "plant:output:electricity": "550 MW",
+    "plant:source": "gas",
+    "power": "plant",
+    "roof:shape": "flat",
+    "wikidata": "Q7232096",
+    "wikipedia": "en:Portlands Energy Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 178328855,
+  "center": {
+    "lat": 43.2061733,
+    "lon": -79.5872688
+  },
+  "tags": {
+    "addr:city": "Grimsby",
+    "addr:housenumber": "300",
+    "addr:postcode": "L3M 4E8",
+    "addr:province": "ON",
+    "addr:street": "North Service Road",
+    "building": "yes",
+    "man_made": "wastewater_plant",
+    "name": "Grimsby Water Treatment Plant",
+    "phone": "+1-905-945-2840",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 179042260,
+  "center": {
+    "lat": 43.0057236,
+    "lon": -79.0496146
+  },
+  "tags": {
+    "pipeline": "substation",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 181028816,
+  "center": {
+    "lat": 43.1244271,
+    "lon": -79.0846935
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "note": "fixme water or sewage treatment plant",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 209189631,
+  "center": {
+    "lat": 43.5074646,
+    "lon": -79.8504081
+  },
+  "tags": {
+    "access": "no",
+    "barrier": "fence",
+    "landuse": "industrial",
+    "operator": "Enbridge",
+    "operator:wikidata": "Q1339966",
+    "pipeline": "substation",
+    "substance": "gas",
+    "utility": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 217385273,
+  "center": {
+    "lat": 43.6920562,
+    "lon": -79.6092336
+  },
+  "tags": {
+    "addr:city": "Mississauga",
+    "addr:housenumber": "3275",
+    "addr:province": "Ontario",
+    "addr:street": "Elmbank Road",
+    "industrial": "oil",
+    "landuse": "industrial",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 232325551,
+  "center": {
+    "lat": 43.0475220,
+    "lon": -79.1460454
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Waste Water Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 234064167,
+  "center": {
+    "lat": 43.8688604,
+    "lon": -79.1001553
+  },
+  "tags": {
+    "landuse": "landfill",
+    "name": "Brock West Landfill",
+    "wikipedia": "en:Brock Road Landfills"
+  }
+},
+{
+  "type": "way",
+  "id": 234064178,
+  "center": {
+    "lat": 43.9089837,
+    "lon": -79.0878608
+  },
+  "tags": {
+    "landuse": "landfill",
+    "name": "Brock North Landfill",
+    "wikipedia": "en:Brock Road Landfills"
+  }
+},
+{
+  "type": "way",
+  "id": 251022261,
+  "center": {
+    "lat": 43.2028842,
+    "lon": -79.0447592
+  },
+  "tags": {
+    "name": "Tennessee Gas Pipeline",
+    "operator": "Tennessee Gas Pipeline Company",
+    "operator:wikidata": "Q7700085",
+    "pipeline": "substation",
+    "substance": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 257797033,
+  "center": {
+    "lat": 43.5601026,
+    "lon": -79.8456388
+  },
+  "tags": {
+    "operator": "Enbridge Gas",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 259926537,
+  "center": {
+    "lat": 43.4824296,
+    "lon": -79.6314158
+  },
+  "tags": {
+    "addr:number": "2477",
+    "addr:street": "Lakeshore Road East",
+    "man_made": "wastewater_plant",
+    "name": "Oakville South East Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 265096981,
+  "center": {
+    "lat": 43.6570676,
+    "lon": -79.3192437
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Ashbridges Bay Wastewater Treatment Plant",
+    "wikidata": "Q4804635",
+    "wikipedia": "en:Ashbridges Bay Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 270041176,
+  "center": {
+    "lat": 43.2165081,
+    "lon": -79.8341047
+  },
+  "tags": {
+    "building": "yes",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 270605414,
+  "center": {
+    "lat": 43.5034931,
+    "lon": -79.6126190
+  },
+  "tags": {
+    "brand:wikipedia": "en:Petro-Canada",
+    "industrial": "refinery",
+    "landuse": "industrial",
+    "name": "Petro-Canada Lubricants"
+  }
+},
+{
+  "type": "way",
+  "id": 281726696,
+  "center": {
+    "lat": 43.3399565,
+    "lon": -80.3151304
+  },
+  "tags": {
+    "barrier": "fence",
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 298948151,
+  "center": {
+    "lat": 43.5777196,
+    "lon": -79.5473086
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Lakeview Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 330807538,
+  "center": {
+    "lat": 43.8875153,
+    "lon": -80.3081890
+  },
+  "tags": {
+    "barrier": "fence",
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 336704000,
+  "center": {
+    "lat": 43.5313078,
+    "lon": -79.8242329
+  },
+  "tags": {
+    "access": "no",
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337944783,
+  "center": {
+    "lat": 43.4229947,
+    "lon": -80.3293009
+  },
+  "tags": {
+    "barrier": "fence",
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 337967775,
+  "center": {
+    "lat": 43.7008950,
+    "lon": -80.3788842
+  },
+  "tags": {
+    "addr:city": "Fergus",
+    "addr:housenumber": "350",
+    "addr:postcode": "N1M 2H6",
+    "addr:province": "ON",
+    "addr:street": "Queen Street West",
+    "man_made": "wastewater_plant",
+    "name": "Centre Wellington Fergus Wastewater Treatment Plant",
+    "phone": "+15198432180",
+    "website": "https://www.centrewellington.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 339851514,
+  "center": {
+    "lat": 43.5306170,
+    "lon": -79.6453116
+  },
+  "tags": {
+    "landuse": "landfill",
+    "name": "Landfill Gas Flaring Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 340966301,
+  "center": {
+    "lat": 43.9184087,
+    "lon": -80.0870542
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Orangeville Water Pollution Control Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 360181543,
+  "center": {
+    "lat": 43.1941971,
+    "lon": -79.5375650
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Baker Road Pollution Control Plant",
+    "operator": "Niagara Region"
+  }
+},
+{
+  "type": "way",
+  "id": 364212711,
+  "center": {
+    "lat": 43.7439539,
+    "lon": -79.6309903
+  },
+  "tags": {
+    "addr:housenumber": "325",
+    "addr:street": "Indian Line",
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 366333945,
+  "center": {
+    "lat": 43.3036764,
+    "lon": -79.9470946
+  },
+  "tags": {
+    "name": "Enbridge",
+    "operator": "Enbridge",
+    "operator:wikidata": "Q1339966",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 377821696,
+  "center": {
+    "lat": 43.9951415,
+    "lon": -79.6370567
+  },
+  "tags": {
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 378672985,
+  "center": {
+    "lat": 43.5119381,
+    "lon": -79.8753667
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 390630732,
+  "center": {
+    "lat": 43.8356504,
+    "lon": -79.6295070
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 394248545,
+  "center": {
+    "lat": 43.3716309,
+    "lon": -79.8309593
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "chain_link",
+    "industrial": "gas",
+    "landuse": "industrial",
+    "note": "natural gas pipeline compression/valve station",
+    "operator": "Enbridge Gas"
+  }
+},
+{
+  "type": "way",
+  "id": 396745483,
+  "center": {
+    "lat": 43.0489750,
+    "lon": -80.2866730
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 407269354,
+  "center": {
+    "lat": 43.6994599,
+    "lon": -79.3564482
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "chain_link",
+    "man_made": "wastewater_plant",
+    "name": "North Toronto Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 418184005,
+  "center": {
+    "lat": 43.4961830,
+    "lon": -79.6189858
+  },
+  "tags": {
+    "addr:city": "Mississauga",
+    "addr:housenumber": "2307",
+    "addr:street": "Lakeshore Road West",
+    "man_made": "wastewater_plant",
+    "name": "Clarkson Wastewater Treatment Plant",
+    "operator": "Region of Peel"
+  }
+},
+{
+  "type": "way",
+  "id": 419599941,
+  "center": {
+    "lat": 43.8896337,
+    "lon": -79.6904174
+  },
+  "tags": {
+    "addr:city": "Nobleton",
+    "addr:housenumber": "7277",
+    "addr:street": "King Road",
+    "man_made": "wastewater_plant",
+    "name": "Nobleton Water Resource Recovery Facility",
+    "operator": "Regional Municipality of York"
+  }
+},
+{
+  "type": "way",
+  "id": 425879650,
+  "center": {
+    "lat": 43.0723887,
+    "lon": -79.9720996
+  },
+  "tags": {
+    "pipeline": "substation",
+    "substation": "valve"
+  }
+},
+{
+  "type": "way",
+  "id": 432006806,
+  "center": {
+    "lat": 43.5696652,
+    "lon": -79.7843016
+  },
+  "tags": {
+    "building": "yes",
+    "man_made": "compressor_station",
+    "name": "Union Gas Ltd. Parkway compressor station"
+  }
+},
+{
+  "type": "way",
+  "id": 437783228,
+  "center": {
+    "lat": 43.6777476,
+    "lon": -79.5798904
+  },
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 438283744,
+  "center": {
+    "lat": 43.5107218,
+    "lon": -79.6161041
+  },
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 446410323,
+  "center": {
+    "lat": 43.4649675,
+    "lon": -79.7897141
+  },
+  "tags": {
+    "addr:housenumber": "443",
+    "addr:street": "Regional Road 25",
+    "man_made": "wastewater_plant",
+    "name": "W.A Bill Johnson Biosolids Management Centre",
+    "operator": "Halton Region"
+  }
+},
+{
+  "type": "way",
+  "id": 463780484,
+  "center": {
+    "lat": 43.1384873,
+    "lon": -79.5711496
+  },
+  "tags": {
+    "landuse": "landfill",
+    "name": "Niagara Road 12 Landfill",
+    "operator": "Region of Niagara"
+  }
+},
+{
+  "type": "way",
+  "id": 479188960,
+  "center": {
+    "lat": 43.3814816,
+    "lon": -80.0048830
+  },
+  "tags": {
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 479534840,
+  "center": {
+    "lat": 43.3880350,
+    "lon": -80.3515431
+  },
+  "tags": {
+    "addr:city": "Cambridge",
+    "addr:housenumber": "395",
+    "addr:street": "Montrose Street",
+    "man_made": "wastewater_plant",
+    "name": "Preston Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 481599734,
+  "center": {
+    "lat": 43.3190267,
+    "lon": -80.2824780
+  },
+  "tags": {
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 481599737,
+  "center": {
+    "lat": 43.3507782,
+    "lon": -80.1176731
+  },
+  "tags": {
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 481599738,
+  "center": {
+    "lat": 43.3503961,
+    "lon": -80.1199812
+  },
+  "tags": {
+    "industrial": "gas",
+    "landuse": "industrial",
+    "name": "Kirkwall Interconnect",
+    "operator": "Enbridge Gas",
+    "pipeline": "substation",
+    "substance": "natural_gas"
+  }
+},
+{
+  "type": "way",
+  "id": 482520023,
+  "center": {
+    "lat": 43.4202006,
+    "lon": -79.7330788
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Mid Halton Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 484241104,
+  "center": {
+    "lat": 43.3285620,
+    "lon": -80.0911153
+  },
+  "tags": {
+    "industrial": "oil",
+    "landuse": "industrial",
+    "name": "Westover Terminal",
+    "operator": "Enbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 484830746,
+  "center": {
+    "lat": 43.0854746,
+    "lon": -79.1956988
+  },
+  "tags": {
+    "landuse": "industrial",
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 487164465,
+  "center": {
+    "lat": 43.1282066,
+    "lon": -80.2296272
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 518118501,
+  "center": {
+    "lat": 43.0813659,
+    "lon": -79.0451573
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Niagara Falls Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 551528586,
+  "center": {
+    "lat": 43.0996978,
+    "lon": -78.9918042
+  },
+  "tags": {
+    "landuse": "landfill",
+    "name": "CECOS Landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 568541938,
+  "center": {
+    "lat": 43.7225844,
+    "lon": -80.3835506
+  },
+  "tags": {
+    "addr:city": "Fergus",
+    "addr:housenumber": "940",
+    "addr:postcode": "N1M 3W1",
+    "addr:province": "ON",
+    "addr:street": "Gartshore Street",
+    "building": "yes",
+    "man_made": "works",
+    "name": "Royalthane Inc.",
+    "phone": "+15198435254",
+    "product": "gas",
+    "website": "https://www.royalthane.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 663897421,
+  "center": {
+    "lat": 43.2156700,
+    "lon": -79.2148065
+  },
+  "tags": {
+    "addr:city": "St. Catharines",
+    "addr:housenumber": "345",
+    "addr:province": "ON",
+    "addr:street": "Lakeshore Road",
+    "building": "yes",
+    "man_made": "wastewater_plant",
+    "name": "Envirofix Corporation"
+  }
+},
+{
+  "type": "way",
+  "id": 682721546,
+  "center": {
+    "lat": 43.1922797,
+    "lon": -79.0692365
+  },
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 706684277,
+  "center": {
+    "lat": 43.7666668,
+    "lon": -79.1505111
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:province": "Ontario",
+    "man_made": "wastewater_plant",
+    "name": "Highland Creek Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 727427686,
+  "center": {
+    "lat": 43.7701423,
+    "lon": -79.1423007
+  },
+  "tags": {
+    "description": "\"The company built a dike system into the adjacent large wetland at the mouth of Highland Creek where it meets Centennial Creek, and then proceeded to use the area as a disposal site for their asbestos.\"\n\nSee http://trca.on.ca/dotAsset/91720.pdf\n(Wayback",
+    "landuse": "landfill",
+    "name": "Asbestos Waste Site (John’s Manville Plant)"
+  }
+},
+{
+  "type": "way",
+  "id": 767730688,
+  "center": {
+    "lat": 43.0681603,
+    "lon": -79.9458039
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 771189125,
+  "center": {
+    "lat": 43.6398702,
+    "lon": -79.8792086
+  },
+  "tags": {
+    "addr:city": "Georgetown",
+    "addr:housenumber": "275",
+    "addr:street": "Mountainview Road South",
+    "man_made": "wastewater_plant",
+    "name": "Georgetown Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 773030535,
+  "center": {
+    "lat": 43.5235656,
+    "lon": -80.2646220
+  },
+  "tags": {
+    "addr:city": "Guelph",
+    "addr:housenumber": "530",
+    "addr:street": "Wellington Street West",
+    "alt_name": "Wastewater Services",
+    "man_made": "wastewater_plant",
+    "name": "Guelph Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 778404147,
+  "center": {
+    "lat": 43.2532279,
+    "lon": -79.7716185
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 786081695,
+  "center": {
+    "lat": 43.0075517,
+    "lon": -79.2373534
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 786384711,
+  "center": {
+    "lat": 43.0627897,
+    "lon": -79.0523915
+  },
+  "tags": {
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 818475648,
+  "center": {
+    "lat": 43.2671957,
+    "lon": -79.7918882
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 825077967,
+  "center": {
+    "lat": 43.5134068,
+    "lon": -80.2415784
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "chain_link",
+    "landuse": "industrial",
+    "name": "Union Gas Station 19V-101",
+    "operator": "Union Gas",
+    "operator:wikidata": "Q7885706",
+    "pipeline": "substation",
+    "ref": "19V-101",
+    "substance": "gas",
+    "substation": "distribution"
+  }
+},
+{
+  "type": "way",
+  "id": 938230606,
+  "center": {
+    "lat": 43.1065694,
+    "lon": -79.1985313
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Thorold Power Plant",
+    "plant:method": "combustion",
+    "plant:output:electricity": "yes",
+    "plant:source": "gas",
+    "power": "plant",
+    "source": "https://www.industryabout.com/country-territories-3/2099-canada/fossil-fuels-energy/32216-thorold-gas-power-plant"
+  }
+},
+{
+  "type": "way",
+  "id": 951362268,
+  "center": {
+    "lat": 43.6498462,
+    "lon": -79.3548275
+  },
+  "tags": {
+    "addr:city": "Toronto",
+    "addr:housenumber": "480",
+    "addr:province": "Ontario",
+    "addr:street": "Lake Shore Boulevard East",
+    "building": "yes",
+    "building:levels": "1",
+    "building:material": "concrete",
+    "man_made": "wastewater_plant",
+    "name": "Cherry Street Stormwater Management Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 957772266,
+  "center": {
+    "lat": 43.5739775,
+    "lon": -80.2318388
+  },
+  "tags": {
+    "industrial": "gas",
+    "landuse": "industrial",
+    "name": "Eastview Landfill Gas Energy Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 973331012,
+  "center": {
+    "lat": 43.2255108,
+    "lon": -79.2187486
+  },
+  "tags": {
+    "addr:city": "St. Catharines",
+    "addr:housenumber": "27",
+    "addr:province": "ON",
+    "addr:street": "Lombardy Avenue",
+    "man_made": "wastewater_plant",
+    "name": "Port Weller Pollution Control Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 1009390013,
+  "center": {
+    "lat": 43.1244674,
+    "lon": -79.1726777
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 1026579555,
+  "center": {
+    "lat": 43.1881887,
+    "lon": -79.8482264
+  },
+  "tags": {
+    "pipeline": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 1090641539,
+  "center": {
+    "lat": 43.2062055,
+    "lon": -79.5870667
+  },
+  "tags": {
+    "landuse": "industrial",
+    "man_made": "wastewater_plant"
+  }
+},
+{
+  "type": "way",
+  "id": 1110448395,
+  "center": {
+    "lat": 43.4721166,
+    "lon": -79.8320430
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 1110775535,
+  "center": {
+    "lat": 43.4794356,
+    "lon": -80.2224010
+  },
+  "tags": {
+    "industrial": "natural_gas",
+    "landuse": "industrial",
+    "name": "Puslinch Transfer Station",
+    "operator": "Enbridge Gas",
+    "pipeline": "substation",
+    "utility": "natural_gas"
+  }
+},
+{
+  "type": "way",
+  "id": 1112540606,
+  "center": {
+    "lat": 43.3669040,
+    "lon": -79.9530583
+  },
+  "tags": {
+    "industrial": "oil",
+    "landuse": "industrial",
+    "operator": "Enbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 1112540608,
+  "center": {
+    "lat": 43.3672718,
+    "lon": -79.8990451
+  },
+  "tags": {
+    "industrial": "oil",
+    "landuse": "industrial",
+    "operator": "Enbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 1112540610,
+  "center": {
+    "lat": 43.4083955,
+    "lon": -79.7738686
+  },
+  "tags": {
+    "industrial": "oil",
+    "landuse": "industrial",
+    "name": "Bronte Junction",
+    "note": "MP-1882.10",
+    "operator": "Enbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 1113742012,
+  "center": {
+    "lat": 43.6125018,
+    "lon": -79.7917655
+  },
+  "tags": {
+    "name": "Winston Churchill & Steeles Feeder Station",
+    "operator": "Enbridge",
+    "operator:wikidata": "Q1339966",
+    "pipeline": "substation",
+    "utility": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 1113742016,
+  "center": {
+    "lat": 43.5028286,
+    "lon": -79.6866256
+  },
+  "tags": {
+    "industrial": "gas",
+    "landuse": "industrial",
+    "operator": "TC Energy"
+  }
+},
+{
+  "type": "way",
+  "id": 1113742017,
+  "center": {
+    "lat": 43.3721804,
+    "lon": -79.8312751
+  },
+  "tags": {
+    "industrial": "gas",
+    "landuse": "industrial",
+    "operator": "TC Energy"
+  }
+},
+{
+  "type": "way",
+  "id": 1169740305,
+  "center": {
+    "lat": 43.2678451,
+    "lon": -79.9433182
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Dundas Wastewater Treatment Plant",
+    "operator": "City of Hamilton"
+  }
+},
+{
+  "type": "way",
+  "id": 1184542902,
+  "center": {
+    "lat": 43.6288102,
+    "lon": -80.0219998
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Acton Wastewater Treatment Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 1215180629,
+  "center": {
+    "lat": 43.7777832,
+    "lon": -79.4984881
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "York University Power Station",
+    "plant:method": "combustion",
+    "plant:output:electricity": "10 MW",
+    "plant:source": "gas",
+    "power": "plant"
+  }
+},
+{
+  "type": "way",
+  "id": 1276556086,
+  "center": {
+    "lat": 43.2629294,
+    "lon": -79.7861561
+  },
+  "tags": {
+    "addr:city": "Hamilton",
+    "addr:country": "CA",
+    "addr:housenumber": "690",
+    "addr:postcode": "L8H 7N8",
+    "addr:province": "ON",
+    "addr:street": "Strathearne Avenue North",
+    "contact:phone": "+1 905 528 9473",
+    "industrial": "metal_processing",
+    "man_made": "works",
+    "name": "ArcelorMittal Long Products Canada Hamilton East",
+    "operator": "ArcelorMittal",
+    "product": "steel_wire"
+  }
+},
+{
+  "type": "way",
+  "id": 1276560130,
+  "center": {
+    "lat": 43.2420575,
+    "lon": -79.7488814
+  },
+  "tags": {
+    "contact:email": "inquiries@baycoat.com",
+    "contact:phone": "+1 905 561 0965",
+    "contact:website": "http://www.baycoat.com/",
+    "industrial": "metal_processing",
+    "man_made": "works",
+    "name": "Baycoat",
+    "operator": "Baycoat",
+    "product": "steel"
+  }
+},
+{
+  "type": "way",
+  "id": 1276567641,
+  "center": {
+    "lat": 43.6822239,
+    "lon": -79.7840202
+  },
+  "tags": {
+    "addr:city": "Brampton",
+    "addr:country": "CA",
+    "addr:housenumber": "14",
+    "addr:postcode": "L6X 2M3",
+    "addr:province": "ON",
+    "addr:street": "Holtby Avenue",
+    "contact:email": "brampton.tubularproducts@arcelormittal.com",
+    "contact:phone": "+1-905-451-2400 x7146",
+    "industrial": "metal_processing",
+    "man_made": "works",
+    "name": "ArcelorMittal Brampton",
+    "operator": "ArcelorMittal",
+    "product": "tubular_steel"
+  }
+},
+{
+  "type": "way",
+  "id": 1531305831,
+  "center": {
+    "lat": 43.1857015,
+    "lon": -79.9010941
+  },
+  "tags": {
+    "pipeline": "substation",
+    "substance": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 1564590698,
+  "center": {
+    "lat": 43.1245363,
+    "lon": -79.1685980
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 1564590699,
+  "center": {
+    "lat": 43.1295468,
+    "lon": -79.1701369
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+},
+{
+  "type": "way",
+  "id": 1564590700,
+  "center": {
+    "lat": 43.1273530,
+    "lon": -79.1586434
+  },
+  "tags": {
+    "landuse": "landfill"
+  }
+}
+
+  ]
+}
